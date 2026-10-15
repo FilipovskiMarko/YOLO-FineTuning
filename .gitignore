@@ -12,3 +12,8 @@
 /.vscode
 
 plots.ipynb
+
+
+!YOLO-Results/train_40ep_tune
+!runsRF-DETR/train/metrics.csv
+!runsRF-DETR/train/training_config.json
