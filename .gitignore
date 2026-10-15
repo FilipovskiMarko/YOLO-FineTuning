@@ -1,0 +1,14 @@
+/.venv
+/CloudCompute
+/Datasets
+/Inputs
+/models
+/runs
+/runsRF-DETR
+/Speeds
+/YOLO-Results
+/yolo-tune
+
+/.vscode
+
+plots.ipynb
