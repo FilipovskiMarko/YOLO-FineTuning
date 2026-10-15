@@ -1,0 +1,75 @@
+description: Ultralytics YOLO26n model trained on /kaggle/input/datasets/raduoprea/traffic-signs/V2
+  - Traffic Signs/data.yaml
+author: Ultralytics
+date: '2026-10-15T10:27:52.199978+02:00'
+version: 8.4.156
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: forb_ahead
+  1: forb_left
+  2: forb_overtake
+  3: forb_right
+  4: forb_speed_over_10
+  5: forb_speed_over_100
+  6: forb_speed_over_130
+  7: forb_speed_over_20
+  8: forb_speed_over_30
+  9: forb_speed_over_40
+  10: forb_speed_over_5
+  11: forb_speed_over_50
+  12: forb_speed_over_60
+  13: forb_speed_over_70
+  14: forb_speed_over_80
+  15: forb_speed_over_90
+  16: forb_stopping
+  17: forb_trucks
+  18: forb_u_turn
+  19: forb_weight_over_3.5t
+  20: forb_weight_over_7.5t
+  21: info_bus_station
+  22: info_crosswalk
+  23: info_highway
+  24: info_one_way_traffic
+  25: info_parking
+  26: info_taxi_parking
+  27: mand_bike_lane
+  28: mand_left
+  29: mand_left_right
+  30: mand_pass_left
+  31: mand_pass_left_right
+  32: mand_pass_right
+  33: mand_right
+  34: mand_roundabout
+  35: mand_straigh_left
+  36: mand_straight
+  37: mand_straight_right
+  38: prio_give_way
+  39: prio_priority_road
+  40: prio_stop
+  41: warn_children
+  42: warn_construction
+  43: warn_crosswalk
+  44: warn_cyclists
+  45: warn_domestic_animals
+  46: warn_other_dangers
+  47: warn_poor_road_surface
+  48: warn_roundabout
+  49: warn_slippery_road
+  50: warn_speed_bumper
+  51: warn_traffic_light
+  52: warn_tram
+  53: warn_two_way_traffic
+  54: warn_wild_animals
+args:
+  batch: 1
+  quantize: null
+channels: 3
+end2end: false
