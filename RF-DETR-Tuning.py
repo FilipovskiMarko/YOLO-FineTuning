@@ -5,7 +5,6 @@ from pathlib import Path
 
 def best_val_map(run_dir):
     # read the best val mAP from the run's logs
-    # this is a placeholder implementation; you need to implement it based on your logging setup
     log_file = Path(run_dir) / "metrics.csv"
     if not log_file.exists():
         return 0.0
@@ -33,7 +32,7 @@ def objective(trial):
         lr_encoder=trial.suggest_float("lr_encoder", 1e-5, 3e-4, log=True),
         weight_decay=trial.suggest_float("weight_decay", 1e-5, 1e-3, log=True),
     )
-    return best_val_map(out)  # your helper: read best val mAP from the run's logs
+    return best_val_map(out)  
 
 optuna.create_study(direction="maximize").optimize(objective, n_trials=15)
 
